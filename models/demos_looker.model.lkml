@@ -1,4 +1,4 @@
-connection: "claro_video_bigquery"
+connection: "demos_bigquery"
 
 include: "/views/**/*.view.lkml"
 include: "/dashboards/**/*.dashboard.lookml"
